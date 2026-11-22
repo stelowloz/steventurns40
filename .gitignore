@@ -1,0 +1,6 @@
+# The readable page must never be committed here. This repository is public.
+source.html
+plain.html
+*.plain.html
+*.source.html
+__pycache__/
