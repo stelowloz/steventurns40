@@ -13,11 +13,11 @@ import base64, hashlib, json, os, re, sys, unicodedata
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 ITER = 600000
-DESC = ("Steven's 40th birthday trip across Asia, June 1 to 27, 2027. See the day-by-day plan, "
+DESC = ("Steven's 40th birthday trip across Asia, May 28 to June 24, 2027. See the day-by-day plan, "
         "pick a leg to join, and find where to stay and what to book.")
-SHARE = "https://steventurns40.com/img/share.jpg?v=3"
+SHARE = "https://steventurns40.com/img/share.jpg?v=4"
 ALT = ("Steven Turns 40, in big sunset-colored numbers on a dark background with gold stars. "
-       "June 1 to 27, 2027, Tokyo to Bangkok.")
+       "May 28 to June 24, 2027, Tokyo to Singapore.")
 ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E"
         "%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23B5174B'/%3E"
         "%3Cstop offset='1' stop-color='%23F59E1B'/%3E%3C/linearGradient%3E%3C/defs%3E"

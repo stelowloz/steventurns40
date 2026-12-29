@@ -26,8 +26,9 @@ The site is locked behind one shared password that Steven gives his guests.
 ## Where things live in the source
 
 - Trip content is data near the top of the script: `LEGS`, `SHOTS`, `HOPS`, `JOIN`, `EAT`, `CHAPTERS` (the day-by-day text), `STAYS`, `CLOCK` (booking deadlines), `LINKS`, `FAQ` and `CREDITS`.
-- Each day's photo and caption is set in `PH`, the calendar labels in `CAL`. Each `EAT` item carries the day it happens on, which links it to the Days page.
-- Colours are tokens on `:root`, with dark-theme values in the two dark blocks. Each destination has its own two-tone ombre, clearly different from the others (raspberry, teal, gold, plum, blue, orange): `--jp`/`--jp2` through `--th`/`--th2`. Blocks, chips, calendar cells and the map route all draw from them.
+- Each day's photo and caption is set in `PH`, the calendar labels in `CAL`. Days without a photo get a text tile from `TILE`. Each `EAT` item carries the day it happens on, which links it to the Days page.
+- The trip starts in May, so a day's number `d` is its June date, and it runs on below 1 for May: 0 is May 31 and -3 is May 28. `mon()` and `dnum()` turn that into a label, and `CAL` is an ordered list for the same reason.
+- Colours are tokens on `:root`, with dark-theme values in the two dark blocks. Each destination has its own two-tone ombre, clearly different from the others (raspberry, teal, gold, plum, blue): `--jp`/`--jp2` through `--sg`/`--sg2`. Orange (`--th`/`--th2`) is no longer a destination; it is the brand accent that finishes the big 40. Blocks, chips, calendar cells and the map route all draw from them.
 - The countdown is a split-flap departure board (`.board`, `setFlap`). It keeps its dark look in both themes.
 - Pages are hash routes: `#trip`, `#days`, `#stays`, `#eats`, `#book`, `#rsvp`, `#faq`.
 - RSVP posts to a Google Form (`RSVP_FORM`, `RSVP_FIELDS`) that feeds the Google Sheet "Steven Turns 40 RSVPs" in Steven's Drive. The form's five questions are Name, Legs joining, Here for, Note and Suggestions; keep the entry ids in step with it. Do not publish his phone number or email.
