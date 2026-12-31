@@ -33,6 +33,7 @@ The site is locked behind one shared password that Steven gives his guests.
 - Pages are hash routes: `#trip`, `#days`, `#stays`, `#eats`, `#book`, `#rsvp`, `#faq`.
 - RSVP posts to a Google Form (`RSVP_FORM`, `RSVP_FIELDS`) that feeds the Google Sheet "Steven Turns 40 RSVPs" in Steven's Drive. The form's five questions are Name, Legs joining, Here for, Note and Suggestions; keep the entry ids in step with it. Do not publish his phone number or email.
 - Hotel price estimates live in `EST` (per hotel) and `RANGE` (per stop). They are rough June estimates, labelled as such on the page.
+- A stay in `STAYS` with `booked:true` is one Steven has actually booked: its first column reads "Where we're staying" with a Booked badge in place of "Our pick". Only set it when he says a hotel is booked, and keep the Stays intro line and the booking clock in step.
 - Entry rules live in `VISA`, shared by the FAQ answers and the Book page.
 
 ## House rules
